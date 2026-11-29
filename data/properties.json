@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://fredroy.ca",
   "agentUrl": "https://propriodirect.com/frederic-roy/",
-  "generatedAt": "2026-11-28T19:28:58.269366+00:00",
+  "generatedAt": "2026-11-29T19:52:46.642640+00:00",
   "listings": [
     {
       "uls": "26992407",
@@ -694,14 +694,14 @@
       "street": "880-ch-du-havre-des-monts",
       "title": "880, Ch. du Havre-des-Monts - Saint-Sauveur",
       "shareTitle": "Maison mobile - 880, Ch. du Havre-des-Monts, Saint-Sauveur",
-      "price": "179 900 $",
+      "price": "",
       "address": "880, Ch. du Havre-des-Monts",
       "cityLabel": "Saint-Sauveur",
       "propertyType": "Maison mobile",
       "size": "",
       "beds": "2",
       "baths": "1",
-      "sold": false,
+      "sold": true,
       "isNew": false,
       "description": "À Saint-Sauveur, cette coquette maison mobile vous séduira par sa luminosité exceptionnelle et son cadre paisible. Située dans un domaine tranquille, elle profite d'un grand salon réchauffé par un magnifique foyer au bois à combustion lente, de deux chambres confortables et d'un bureau pratique. Emplacement de rêve pour les amateurs de ski et de plein air: village, restos, vélo de montagne et parc aquatique à quelques minutes, autoroute et épiceries tout près, Montréal à une heure. Rénovée avec soin au fil des ans, elle n'attend que vous!",
       "proprioUrl": "https://propriodirect.com/laurentides/saint-sauveur/maison-mobile-a-vendre/880-ch-du-havre-des-monts-22530726/",
