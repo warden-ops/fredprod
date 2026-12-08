@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:48:24.282698+00:00",
+  "generatedAt": "2026-12-08T01:09:45.209467+00:00",
   "agentUrl": "https://propriodirect.com/frederic-roy/",
   "includeSold": true,
   "maxListings": 50,
-  "removedStale": [],
+  "removedStale": [
+    "/home/runner/work/fredprod/fredprod/assets/img/proprietes/22530726",
+    "/home/runner/work/fredprod/fredprod/assets/img/proprietes/22530726.jpg"
+  ],
   "listings": [
     {
       "uls": "26992407",
@@ -152,14 +155,6 @@
       "source": "centris",
       "publicPath": "/ca/qc/saint-hippolyte/centre/900-ch-du-lac-connelly/",
       "ogShareImage": "assets/img/proprietes/23254573/og-share.jpg"
-    },
-    {
-      "uls": "22530726",
-      "photoCount": 0,
-      "photos": [],
-      "source": "proprio",
-      "publicPath": "/ca/qc/saint-sauveur/centre/880-ch-du-havre-des-monts/",
-      "ogShareImage": null
     }
   ]
 }
