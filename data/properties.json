@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://fredroy.ca",
   "agentUrl": "https://propriodirect.com/frederic-roy/",
-  "generatedAt": "2026-12-17T17:34:46.975472+00:00",
+  "generatedAt": "2026-12-18T17:18:38.051157+00:00",
   "listings": [
     {
       "uls": "26992407",
@@ -410,120 +410,6 @@
         "Évaluation totale": "79,300 $"
       },
       "additionalInfo": ""
-    },
-    {
-      "uls": "19496833",
-      "country": "ca",
-      "province": "qc",
-      "city": "blainville",
-      "sector": "centre",
-      "street": "127-54e-avenue-e-103",
-      "title": "127, 54e Avenue E., 103 - Blainville",
-      "shareTitle": "Appartement - 127, 54e Avenue E., 103, Blainville",
-      "price": "",
-      "address": "127, 54e Avenue E., 103",
-      "cityLabel": "Blainville",
-      "propertyType": "Appartement",
-      "size": "110.8 mc",
-      "beds": "2",
-      "baths": "1",
-      "sold": true,
-      "isNew": false,
-      "description": "Superbe condo d'environ 1 200 pi², très bien entretenu et libre immédiatement. Il offre deux chambres de belles dimensions, de grandes pièces et une belle luminosité naturelle. Vous profiterez également de deux stationnements et d'un emplacement pratique, à moins de 5 minutes à pied de la gare de Blainville, près de la route 117 et de nombreux services. Animaux permis sous conditions et location permise pour une durée minimale d'un an.",
-      "proprioUrl": "https://propriodirect.com/laurentides/blainville/appartement-a-vendre/127-54e-avenue-e-103-19496833/",
-      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/19496833",
-      "fallbackImage": "19496833.jpg",
-      "publicPath": "/ca/qc/blainville/centre/127-54e-avenue-e-103/",
-      "postalCode": "J7C0H3",
-      "datePosted": "2026/09/16",
-      "yearBuilt": "2008",
-      "livingArea": "110.8 mc",
-      "floorLevel": "Rez-de-chaussée",
-      "condoFees": "280 $ / mois",
-      "parking": "Extérieur",
-      "highlights": {
-        "Année de construction": "2008",
-        "Superficie habitable": "110.8 mc",
-        "Niveau": "Rez-de-chaussée",
-        "Frais de copropriété": "280 $ / mois",
-        "Stationnement (total)": "Extérieur"
-      },
-      "details": {
-        "Équipement disponible": "Installation aspirateur central, Balcon privé, Échangeur d'air, Thermopompe centrale",
-        "Zonage": "Résidentiel",
-        "Mode de chauffage": "Air soufflé",
-        "Système d'égouts": "Municipal",
-        "Stationnement (total)": "Extérieur",
-        "Énergie pour le chauffage": "Gaz naturel",
-        "Approvisionnement en eau": "Municipalité"
-      },
-      "inclusions": "foyer au gaz naturel, Fixtures et luminaires.",
-      "exclusions": "",
-      "rooms": [
-        {
-          "name": "Hall d'entrée/Vestibule",
-          "level": "1er niveau/RDC",
-          "dimensions": "3.5 X 6.1 ft irr / 1.04 X 1.85 m irr",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Salon",
-          "level": "1er niveau/RDC",
-          "dimensions": "15 X 16.1 ft irr / 4.57 X 4.90 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Salle à manger",
-          "level": "1er niveau/RDC",
-          "dimensions": "10.2 X 18 ft irr / 3.10 X 5.49 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Cuisine",
-          "level": "1er niveau/RDC",
-          "dimensions": "8.3 X 8.8 ft irr / 2.51 X 2.64 m irr",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Chambre à coucher principale",
-          "level": "1er niveau/RDC",
-          "dimensions": "12.2 X 14.7 ft irr / 3.71 X 4.45 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Chambre à coucher",
-          "level": "1er niveau/RDC",
-          "dimensions": "10.1 X 13 ft irr / 3.07 X 3.96 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "1er niveau/RDC",
-          "dimensions": "11 X 11.6 ft irr / 3.35 X 3.51 m irr",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Rangement",
-          "level": "1er niveau/RDC",
-          "dimensions": "8.4 X 8.8 ft irr / 2.54 X 2.64 m irr",
-          "flooring": "Béton"
-        },
-        {
-          "name": "Salle de lavage",
-          "level": "1er niveau/RDC",
-          "dimensions": "7.4 X 7.1 ft irr / 2.24 X 2.16 m irr",
-          "flooring": "Céramique"
-        }
-      ],
-      "taxes": {
-        "Total taxes": "2,562 $",
-        "Taxes municipales": "2,329 $",
-        "Taxes scolaires": "233 $",
-        "Terrain": "74,700 $",
-        "Bâtiment": "280,700 $",
-        "Évaluation totale": "355,400 $"
-      },
-      "additionalInfo": "Découvrez ce superbe condo d'environ 1 200 pi², offrant deux chambres de belles dimensions, de grandes pièces et une fenestration abondante. La lumière naturelle entre généreusement dans les espaces de vie, créant une ambiance chaleureuse et agréable tout au long de la journée. Le condo est libre immédiatement et a été très bien entretenu. Vous y trouverez une salle de bain complète avec douche indépendante, des espaces de vie conviviaux et fonctionnels, ainsi qu'un espace supplémentaire pouvant être aménagé en bureau ou en pièce polyvalente selon vos besoins. Deux espaces de stationnement sont également inclus. La localisation est un véritable atout. La gare de Blainville se trouve à moins de 5 minutes de marche, facilitant les déplacements au quotidien. La propriété est aussi située tout près de la route 117, permettant un accès rapide aux commerces, restaurants et différents services du secteur. On retrouve également à proximité des parcs, pistes cyclables, écoles, garderies, l'aréna de Blainville, la bibliothèque Paul-Mercier ainsi que plusieurs autres commodités. Les fiches comparables confirment aussi la proximité du train de banlieue, du transport en commun et de nombreux services. La copropriété est bien entretenue et bénéficie d'une bonne gestion. Les animaux sont permis sous certaines conditions et la location est autorisée pour une durée minimale d'un an, offrant ainsi une belle flexibilité aux futurs propriétaires."
     },
     {
       "uls": "18012999",

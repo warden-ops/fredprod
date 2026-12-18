@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-17T17:34:46.976382+00:00",
+  "generatedAt": "2026-12-18T17:18:38.052178+00:00",
   "agentUrl": "https://propriodirect.com/frederic-roy/",
   "includeSold": true,
   "maxListings": 50,
-  "removedStale": [],
+  "removedStale": [
+    "/home/runner/work/fredprod/fredprod/assets/img/proprietes/19496833",
+    "/home/runner/work/fredprod/fredprod/assets/img/proprietes/19496833.jpg"
+  ],
   "listings": [
     {
       "uls": "26992407",
@@ -106,14 +109,6 @@
       "source": "centris",
       "publicPath": "/ca/qc/lac-superieur/centre/mtee-brien/",
       "ogShareImage": "assets/img/proprietes/16373762/og-share.jpg"
-    },
-    {
-      "uls": "19496833",
-      "photoCount": 0,
-      "photos": [],
-      "source": "proprio",
-      "publicPath": "/ca/qc/blainville/centre/127-54e-avenue-e-103/",
-      "ogShareImage": null
     },
     {
       "uls": "18012999",
